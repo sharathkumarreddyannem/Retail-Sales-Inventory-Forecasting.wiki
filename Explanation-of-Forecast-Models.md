@@ -1,0 +1,4 @@
+- ARIMA: Classical time series model capturing trend & seasonality
+- Holt-Winters: Exponential smoothing with trend and seasonality
+- Prophet: Additive model with regressors for promotions/holidays
+- LSTM: Deep learning model capturing complex temporal patterns
